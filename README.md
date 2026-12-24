@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://companionregistry.com/"><img src="https://avatars.githubusercontent.com/u/373081021?s=192&amp;v=4" width="88" height="88" alt="The Companion Registry"></a>
+</p>
+
 # Awesome AI Companions
 
 A field guide to AI companion memory, chat exports, roleplay tools and research. Start with a question, then follow a primary source. Entries describe specific controls or workflows. This guide has no paid placements or affiliate links.
